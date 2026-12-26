@@ -41,10 +41,9 @@ UI = {
         "short_answer": "Short answer", "key_points": "Key points", "last_checked": "Last checked",
         "edition": "First edition, 20 Oct 2026", "faq": "Common questions", "sources": "Sources",
         "accessed": "Accessed", "primary": "Primary source", "related": "Keep reading", "toc": "On this page",
-        "independent": "Know Your Data Center is an independent educational project by A2 Learning Studio, "
-                       "drawing on construction research at Kennesaw State University. Views are the author's own. It is not an "
-                       "official publication of Kennesaw State University or the Fulton County Library System, and it "
-                       "is not for or against any project.",
+        "independent": "Know Your Data Center is an independent educational project by A2 Learning Studio. "
+                       "Views are the author's own. It is not an official publication of any university or of the "
+                       "Fulton County Library System, and it is not for or against any project.",
         "fellowship": "A2 Learning Studio includes a 2026 Google Higher Ed Faculty AI Fellow. Google does not pay for, review or "
                       "approve anything on this site.",
         "license": "Text CC BY 4.0. No ads, no sign-up, no tracking cookies.",
@@ -61,10 +60,9 @@ UI = {
         "short_answer": "Respuesta corta", "key_points": "Puntos clave", "last_checked": "Última revisión",
         "edition": "Primera edición, 20 de octubre de 2026", "faq": "Preguntas frecuentes", "sources": "Fuentes",
         "accessed": "Consultado el", "primary": "Fuente primaria", "related": "Siga leyendo", "toc": "En esta página",
-        "independent": "Know Your Data Center es un proyecto educativo independiente de A2 Learning Studio, "
-                       "inspirado en investigación de construcción en Kennesaw State University. Las opiniones son del autor. No es una "
-                       "publicación oficial de Kennesaw State University ni del Sistema de Bibliotecas del Condado de "
-                       "Fulton, y no está a favor ni en contra de ningún proyecto.",
+        "independent": "Know Your Data Center es un proyecto educativo independiente de A2 Learning Studio. "
+                       "Las opiniones son del autor. No es una publicación oficial de ninguna universidad ni del Sistema "
+                       "de Bibliotecas del Condado de Fulton, y no está a favor ni en contra de ningún proyecto.",
         "fellowship": "A2 Learning Studio incluye a un becario 2026 del programa Google Higher Ed Faculty AI Fellowship. Google no "
                       "paga, no revisa ni aprueba nada de este sitio.",
         "license": "Texto con licencia CC BY 4.0. Sin anuncios, sin registro y sin cookies de seguimiento.",

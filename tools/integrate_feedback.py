@@ -6,12 +6,13 @@ repository's build, tests, npm scripts or CI runs or imports it.
 import argparse
 import hashlib
 import json
+import os
 from pathlib import Path
 import re
 import shutil
 
 WORK = Path(__file__).resolve().parents[1]
-ORIGINAL = Path(r"C:\Users\alike\OneDrive - Kennesaw State University\22- Fall 26\Know Your Data Center (site)")
+ORIGINAL = Path(os.environ.get("OneDriveCommercial", ""), "22- Fall 26", "Know Your Data Center (site)")
 EXPORT = Path("_publish/pecan-grove-playtest")
 PLAN = WORK / "feedback-integration-plan.json"
 BACKUP = WORK / "backups/feedback-update-2026-10-12"

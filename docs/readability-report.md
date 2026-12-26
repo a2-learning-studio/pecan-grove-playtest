@@ -32,7 +32,7 @@ Every flagged string remains open unless an exact-text exception has explicit hu
 | en:core:W.newBest | FK grade | 5.2 | 3 / 3 | FK grade above 5; short sample; unreviewed | New personal best! |
 | en:core:W.chapters.0 | FK grade | 9.2 | 3 / 3 | FK grade above 5; short sample; unreviewed | Notice and understand |
 | en:core:W.chapters.2 | FK grade | 8.8 | 2 / 2 | FK grade above 5; short sample; unreviewed | Find solutions |
-| en:core:W.footer | FK grade | 5.9 | 22 / 8 | FK grade above 5; unreviewed | Made with the help of AI tools. Voices made with ElevenLabs AI. Ideas from construction research at Kennesaw State University. v0.1 |
+| en:core:W.footer | FK grade | 5.9 | 22 / 8 | FK grade above 5; unreviewed | Made with the help of AI tools. Voices made with ElevenLabs AI. v0.1 |
 | en:core:W.consentHeading | FK grade | 8.8 | 2 / 2 | FK grade above 5; short sample; unreviewed | Playtest sharing |
 | en:core:X.parts3.0 | FK grade | 8.4 | 1 / 1 | FK grade above 5; short sample; unreviewed | Listen |
 | en:core:X.settings | FK grade | 8.4 | 1 / 1 | FK grade above 5; short sample; unreviewed | Settings |

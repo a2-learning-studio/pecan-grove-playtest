@@ -1,5 +1,5 @@
 /* A² Studio 1.0 — design tokens, base and components
-   A2 Learning Studio · Dr. Arezou Shafaghat · Kennesaw State University
+   A2 Learning Studio · Dr. Arezou Shafaghat
 
    Contract
    - Tokens live on :root as --a2-* custom properties. Light is the default; dark applies with
@@ -38,7 +38,7 @@
   --a2-primary: #13243B;          /* the main action: ink-filled */
   --a2-primary-hover: #1F3654;
   --a2-on-primary: #FFFFFF;
-  --a2-accent: #E0A12C;           /* KSU gold: you are here / act now */
+  --a2-accent: #E0A12C;           /* gold: you are here / act now */
   --a2-accent-hover: #D0911B;
   --a2-on-accent: #13243B;        /* 6.9:1 */
   --a2-accent-text: #8A5B00;      /* gold as text on light         5.9:1 */

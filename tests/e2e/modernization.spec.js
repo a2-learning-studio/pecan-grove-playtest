@@ -749,7 +749,7 @@ test('Privacy and notes on this device shows the notice and only counts notes, a
   else{const remove=page.locator('#pt-new-player-delete');if(await remove.isVisible())await remove.click();await page.locator('#pt-new-player-confirm').click();}
   await expect(page.locator('#pt-player-ready')).toBeVisible();
   await page.locator('#pt-device-open').click();await expect(page.locator('#pt-device-dialog')).toBeVisible();await expect(page.locator('#pt-device-title')).toBeFocused();
-  await page.locator('#pt-device-privacy > summary').click();await expect(page.locator('#pt-device-privacy')).toContainText('akeyvanf@kennesaw.edu');const cloud=await page.evaluate(()=>!!document.getElementById('pt-feedback').dataset.endpoint);
+  await page.locator('#pt-device-privacy > summary').click();await expect(page.locator('#pt-device-privacy')).toContainText('alikeyvanfar@gmail.com');const cloud=await page.evaluate(()=>!!document.getElementById('pt-feedback').dataset.endpoint);
   // CI runs this against dist-e2e, which has a placeholder receiver and a test close-out code; a local build may have neither.
   await expect(page.locator('#pt-device-privacy')).toContainText(cloud?'nothing leaves this device until a grown-up reviews a note':'This copy of the game is not connected');
   if(keep)await expect(page.locator('#pt-device-privacy')).toContainText('keep them on this device for Facilitator close-out, which opens only with the facilitator\'s code');

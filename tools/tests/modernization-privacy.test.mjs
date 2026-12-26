@@ -370,7 +370,7 @@ test('Privacy and notes on this device shows the notice and only counts notes: n
   c.el('device').click();
   const dialog = c.id('pt-device-dialog'); assert.equal(dialog.open, true); assert.equal(c.doc.activeElement, c.id('pt-device-title'));
   const notice = textOf(c.id('pt-device-privacy'));
-  for (const fact of [/akeyvanf@kennesaw\.edu/, /Google Apps Script/, /nothing leaves this device until a grown-up reviews a note/, /random codes/, /when it started and last changed, and whether it has ended/, /eight most recent players/, /Erase all Pecan Grove data on this device/,
+  for (const fact of [/alikeyvanfar@gmail\.com/, /Google Apps Script/, /nothing leaves this device until a grown-up reviews a note/, /random codes/, /when it started and last changed, and whether it has ended/, /eight most recent players/, /Erase all Pecan Grove data on this device/,
     /names of files downloaded during the current player's turn/, /review and send them, keep them on this device for Facilitator close-out, which opens only with the facilitator's code, or delete them/, /Notes the team has received stay on this device as they were sent/]) assert.match(notice, fact);
   assert.match(textOf(dialog), /Players: 2\. Notes: 2\. Not received by the playtest team: 2\./);
   assert.match(textOf(dialog), /only counts them\. The facilitator reads them in Facilitator close-out, under For grown-ups, with the facilitator's code\./);

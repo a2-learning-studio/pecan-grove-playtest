@@ -50,7 +50,7 @@ SOCIAL = {
 }
 
 # Accessibility barrier reports go to the studio's existing contact (the project's commit address).
-ACCESS_CONTACT = "akeyvanf@kennesaw.edu"
+ACCESS_CONTACT = "alikeyvanfar@gmail.com"
 
 CSP = ("default-src 'self'; script-src 'self'; style-src 'self'; "
        "style-src-attr 'unsafe-hashes' 'sha256-3oFxofzq3N//6J8H86e9ul4WT2OkJrtonB66gn/TLJw='; "

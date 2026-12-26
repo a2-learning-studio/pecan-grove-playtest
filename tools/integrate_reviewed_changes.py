@@ -15,7 +15,7 @@ import shutil
 import uuid
 
 WORK = Path(__file__).resolve().parents[1]
-ORIGINAL = Path(r"C:\Users\alike\OneDrive - Kennesaw State University\22- Fall 26\Know Your Data Center (site)").resolve()
+ORIGINAL = Path(os.environ.get("OneDriveCommercial", ""), "22- Fall 26", "Know Your Data Center (site)").resolve()
 PLAN = WORK / "integration-plan.json"
 BACKUPS = WORK / "backups"
 GAME = PurePosixPath("assets/games/community-builders")

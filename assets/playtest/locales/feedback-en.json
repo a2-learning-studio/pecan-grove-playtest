@@ -71,7 +71,7 @@
   "privacySentCloud": "What is sent, and when: nothing leaves this device until a grown-up reviews a note and chooses Send. A sent note includes its text with contact details removed, the stop, rating and topic, the language, the game version, the times it was written and its random codes. With the notes goes a short record of that player's session: when it started and last changed, and whether it has ended, with the language, the game version and random codes. Scores are sent only if a grown-up turns on score sharing: with the notes they send, or as soon as a stop is finished if the second box is also on.",
   "privacySentLocal": "What is sent: nothing. This copy of the game is not connected to the playtest team.",
   "privacyWho": "Who receives sent notes: the playtest team, in a private Google Sheet. Notes travel through Google Apps Script, a Google service.",
-  "privacyContact": "Questions about this play-test or about notes already sent? Email akeyvanf@kennesaw.edu and include the player code shown in the feedback panel.",
+  "privacyContact": "Questions about this play-test or about notes already sent? Email alikeyvanfar@gmail.com and include the player code shown in the feedback panel.",
   "privacyDelete": "To delete what this game saved on this device, use Erase all Pecan Grove data on this device below, or clear this site's data in the browser settings. Excel and progress files you saved stay where you saved them.",
   "privacyTries": "So that nobody can guess the close-out code, wrong codes typed on this device are counted, without the codes themselves. Erase all keeps this count; clearing this site's data in the browser settings removes it.",
   "deviceNotesTitle": "Notes saved on this device",

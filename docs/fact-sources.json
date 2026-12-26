@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "about": "Outside sources for every real-world claim in Community Builders of Pecan Grove: Stop 10's 16 real-place cards, the grown-up notes about Georgia, and the kids' definition of a data center. Pecan Grove's own story evidence stays in the stop files (see docs/content-review.md). tools/check-fact-sources.mjs fails when a claim has no source or checked date, or when its English or Spanish wording changed after the check. The educator sheet (tools/make_educator.py) prints this register for grown-ups.",
   "corrections": {
-    "email": "akeyvanf@kennesaw.edu",
+    "email": "alikeyvanfar@gmail.com",
     "note": "The A2 Learning Studio corrections contact printed on the studio's Build the Campus educator sheet. The owners still need to confirm it for this game."
   },
   "sources": {

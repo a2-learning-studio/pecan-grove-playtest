@@ -135,7 +135,7 @@
       "Busca soluciones",
       "Sigue participando"
     ],
-    "footer": "Hecho con ayuda de herramientas de IA. Voces hechas con IA de ElevenLabs. Ideas de investigación en construcción de Kennesaw State University. v0.2.0",
+    "footer": "Hecho con ayuda de herramientas de IA. Voces hechas con IA de ElevenLabs. v0.2.0",
     "part": {
       "$args": [
         "n"

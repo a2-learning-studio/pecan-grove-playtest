@@ -135,7 +135,7 @@
       "Find solutions",
       "Stay involved"
     ],
-    "footer": "Made with the help of AI tools. Voices made with ElevenLabs AI. Ideas from construction research at Kennesaw State University. v0.2.0",
+    "footer": "Made with the help of AI tools. Voices made with ElevenLabs AI. v0.2.0",
     "part": {
       "$args": [
         "n"
